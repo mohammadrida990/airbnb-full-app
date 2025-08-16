@@ -76,6 +76,7 @@ const ListingCard = ({
           <Image
             alt=""
             fill
+            priority
             src={data.imageSrc || "/assets/avatar.png"}
             className="w-full h-full object-cover group-hover:scale-110 transition"
           />

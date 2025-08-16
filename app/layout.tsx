@@ -56,7 +56,7 @@ export default async function RootLayout({
           <Navbar currentUser={currentUser} />
         </ClientOnly>
 
-        <div className="pt-30 pb-20">{children}</div>
+        <div className="px-10 pt-35 pb-20">{children}</div>
       </body>
     </html>
   );

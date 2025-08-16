@@ -14,6 +14,7 @@ import Input from "./Input";
 import axios from "axios";
 import toast from "react-hot-toast";
 import { useRouter } from "next/navigation";
+import ImageUpload from "./ImageUpload";
 
 enum STEPS {
   CATEGORY = 0,
@@ -55,6 +56,7 @@ const RentModal = () => {
   const guestCount = watch("guestCount");
   const roomCount = watch("roomCount");
   const bathroomCount = watch("bathroomCount");
+  const imageSrc = watch("imageSrc");
 
   const setCustomValue = (id: string, value: any) => {
     setValue(id, value, {
@@ -194,6 +196,22 @@ const RentModal = () => {
           subtitle="How many Bathrooms do you have"
           value={bathroomCount}
           onChange={(v) => setCustomValue("bathroomCount", v)}
+        />
+      </div>
+    );
+  }
+
+  if (step === STEPS.IMAGES) {
+    bodyContent = (
+      <div className="flex flex-col gap-8">
+        <Heading
+          title="Add a photo of your place"
+          subtitle="Show guests what your place looks like"
+        />
+
+        <ImageUpload
+          value={imageSrc}
+          onChange={(v) => setCustomValue("imageSrc", v)}
         />
       </div>
     );

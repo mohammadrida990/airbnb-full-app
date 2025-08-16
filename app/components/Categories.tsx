@@ -110,7 +110,7 @@ const Categories = () => {
 
   return (
     <Container>
-      <div className="flex flex-row justify-between items-center pt-10 overflow-x-auto">
+      <div className="flex flex-row justify-between items-center bg-white mt-10 border-b overflow-x-auto">
         {categories.map((item) => (
           <CategoryBox
             key={item.label}

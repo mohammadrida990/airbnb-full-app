@@ -13,8 +13,8 @@ type NavbarProps = {
 
 const Navbar = ({ currentUser }: NavbarProps) => {
   return (
-    <div className="z-10 fixed bg-white shadow-sm w-full h-ful">
-      <div className="py-4 border-b-sm">
+    <div className="z-10 fixed bg-white shadow-sm w-full h-[100px]">
+      <div className="pt-5 pb-8 border-b-sm">
         <Container>
           <div className="flex flex-row justify-between items-center gap-3 md:gap-0">
             <Logo />

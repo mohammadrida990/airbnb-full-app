@@ -93,14 +93,14 @@ const UserMenu = ({ currentUser }: UserMenuProps) => {
             ) : (
               <>
                 <MenuItem
-                  label="login"
+                  label="Login"
                   onClick={() => {
                     loginModal.onOpen();
                   }}
                 />
 
                 <MenuItem
-                  label="signup"
+                  label="Signup"
                   onClick={() => {
                     registerModal.onOpen();
                   }}

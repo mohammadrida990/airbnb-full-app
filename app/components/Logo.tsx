@@ -13,6 +13,7 @@ const Logo = () => {
       className="hidden md:block h-15 cursor-pointer"
       height={100}
       width={100}
+      priority
       onClick={() => router.push("/")}
     />
   );
